@@ -1,0 +1,38 @@
+# Secrets & credentials
+.env
+.env.local
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Temp / processing
+.tmp/
+tmp/
+
+# OS
+.DS_Store
+thumbs.db
+
+# Logs
+*.log
+
+#IDE
+.vscode/
+.idea/
+*.swp
+
+
+# Database
+*.db
+checkpoints.db
