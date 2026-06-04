@@ -1,10 +1,10 @@
-# Job Search Multi-Agent System
+## Job Search Multi-Agent System
 
 نظام بحث عن الوظائف متعدد الوكلاء (Multi-Agent) مبني باستخدام **Python + LangGraph + Anthropic Claude API** مباشرةً (بدون نماذج LangChain). يساعدك على البحث عن الوظائف، تحليل سيرتك الذاتية ومطابقتها مع الوظائف، وكتابة رسائل التقديم الاحترافية — مع خطوة موافقة بشرية (Human-in-the-Loop) قبل إرسال أي إيميل.
 
 ---
 
-## ✨ المميزات
+## المميزات
 
 -**Orchestrator ذكي** يوجّه الطلب إلى الوكيل المناسب (بحث / سيرة ذاتية / رد مباشر).
 -**البحث عن الوظائف** عبر Tavily Search API.
@@ -21,7 +21,7 @@
 
 
 
-## 🏗️ مخطط المشروع (Architecture)
+## مخطط المشروع (Architecture)
 
 ```mermaid
 graph TD
