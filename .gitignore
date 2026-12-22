@@ -36,3 +36,5 @@ thumbs.db
 # Database
 *.db
 checkpoints.db
+
+.gitignore
